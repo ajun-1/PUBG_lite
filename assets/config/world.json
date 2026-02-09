@@ -1,0 +1,63 @@
+{
+    "terrain": {
+        "chunk_size": 256,
+        "height_scale": 100.0,
+        "world_size_chunks": 16,
+        "lod_levels": 4,
+        "lod_distances": [100.0, 300.0, 600.0, 1000.0],
+        "texture_scale": 50.0
+    },
+    "vegetation": {
+        "tree_density": 0.3,
+        "grass_density": 0.8,
+        "bush_density": 0.2,
+        "tree_types": ["oak", "pine", "birch"],
+        "min_tree_height": 5.0,
+        "max_tree_height": 15.0,
+        "vegetation_noise_scale": 0.05,
+        "vegetation_noise_threshold": 0.4
+    },
+    "buildings": {
+        "spawn_probability": 0.1,
+        "types": [
+            {
+                "name": "house_small",
+                "size": [8, 6],
+                "floors": 1,
+                "loot_spots": 3
+            },
+            {
+                "name": "house_medium",
+                "size": [12, 10],
+                "floors": 2,
+                "loot_spots": 6
+            },
+            {
+                "name": "warehouse",
+                "size": [20, 15],
+                "floors": 1,
+                "loot_spots": 8
+            },
+            {
+                "name": "apartment",
+                "size": [15, 12],
+                "floors": 4,
+                "loot_spots": 12
+            }
+        ]
+    },
+    "weather": {
+        "day_cycle_duration_minutes": 20.0,
+        "fog_density_base": 0.001,
+        "rain_probability": 0.2,
+        "wind_speed_range": [0.0, 15.0]
+    },
+    "materials": {
+        "concrete": { "penetration_resistance": 0.8, "ricochet_chance": 0.3 },
+        "wood": { "penetration_resistance": 0.2, "ricochet_chance": 0.1 },
+        "metal": { "penetration_resistance": 0.9, "ricochet_chance": 0.6 },
+        "glass": { "penetration_resistance": 0.05, "ricochet_chance": 0.0 },
+        "dirt": { "penetration_resistance": 0.4, "ricochet_chance": 0.0 },
+        "water": { "penetration_resistance": 0.6, "ricochet_chance": 0.0 }
+    }
+}

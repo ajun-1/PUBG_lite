@@ -1,0 +1,99 @@
+[package]
+name = "pubg_lite"
+version = "0.1.0"
+edition = "2021"
+authors = ["Developer"]
+description = "PUBG-like tactical shooter game built with Bevy engine"
+license = "MIT"
+repository = ""
+rust-version = "1.75"
+
+# ============================================================================
+# 开发环境优化配置
+# ============================================================================
+
+[features]
+default = []
+# 开发时启用动态链接，大幅加速编译
+dev = ["bevy/dynamic_linking"]
+
+# ============================================================================
+# 依赖配置 - Bevy 0.15+ 生态系统
+# ============================================================================
+
+[dependencies]
+# Bevy 游戏引擎 - 核心框架
+bevy = { version = "0.15", features = [
+    "bevy_asset",           # 资产加载系统
+    "bevy_audio",           # 音频系统
+    "bevy_winit",           # 窗口管理
+    "bevy_render",          # 渲染系统
+    "bevy_pbr",             # PBR 3D 渲染
+    "bevy_gltf",            # glTF 模型加载
+    "bevy_scene",           # 场景管理
+    "bevy_ui",              # UI 系统
+    "bevy_text",            # 文本渲染
+    "bevy_state",           # 游戏状态管理
+    "multi_threaded",       # 多线程支持
+    "png",                  # PNG 图片支持
+    "hdr",                  # HDR 图片支持
+    "tonemapping_luts",     # 色调映射
+    "default_font",         # 默认字体
+    "x11",                  # Linux X11 支持
+] }
+
+# Rapier 3D 物理引擎
+bevy_rapier3d = { version = "0.28", features = [
+    "simd-stable",          # SIMD 加速
+    "debug-render-3d",      # 调试渲染
+] }
+
+# AI 行为树库 - 用于敌人 AI
+big-brain = "0.21"
+
+# 序列化支持 - 存档系统
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# 随机数生成 - 程序化生成
+rand = "0.8"
+noise = "0.9"              # Perlin 噪声生成
+
+# 数学库扩展
+glam = "0.29"
+
+# 日志系统
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+# ============================================================================
+# 开发依赖
+# ============================================================================
+
+[dev-dependencies]
+criterion = "0.5"          # 性能基准测试
+
+# ============================================================================
+# 构建配置 - 性能优化
+# ============================================================================
+
+# 开发模式优化 - 保持快速编译同时提供足够性能
+[profile.dev]
+opt-level = 1              # 基础优化
+
+# 对依赖进行更高优化（它们不需要重复编译）
+[profile.dev.package."*"]
+opt-level = 3
+
+# 发布模式 - 最大性能
+[profile.release]
+lto = "thin"               # 链接时优化
+codegen-units = 1          # 单代码生成单元，更好优化
+opt-level = 3              # 最高优化级别
+strip = true               # 移除调试符号
+
+# 发布模式但保留调试信息
+[profile.release-with-debug]
+inherits = "release"
+debug = true
+strip = false

@@ -1,0 +1,195 @@
+{
+    "weapons": {
+        "ak47": {
+            "name": "AK-47",
+            "caliber": "7.62x39mm",
+            "damage": 47,
+            "fire_rate": 600,
+            "magazine_size": 30,
+            "reload_time": 2.5,
+            "muzzle_velocity": 715.0,
+            "recoil_vertical": 12.0,
+            "recoil_horizontal": 3.5,
+            "penetration": 35,
+            "accuracy": 0.85,
+            "range_effective": 400,
+            "weight": 3.47
+        },
+        "m4a1": {
+            "name": "M4A1",
+            "caliber": "5.56x45mm",
+            "damage": 41,
+            "fire_rate": 850,
+            "magazine_size": 30,
+            "reload_time": 2.2,
+            "muzzle_velocity": 940.0,
+            "recoil_vertical": 8.0,
+            "recoil_horizontal": 2.5,
+            "penetration": 28,
+            "accuracy": 0.92,
+            "range_effective": 500,
+            "weight": 3.4
+        },
+        "kar98k": {
+            "name": "Kar98k",
+            "caliber": "7.92x57mm",
+            "damage": 75,
+            "fire_rate": 27,
+            "magazine_size": 5,
+            "reload_time": 4.0,
+            "muzzle_velocity": 760.0,
+            "recoil_vertical": 35.0,
+            "recoil_horizontal": 5.0,
+            "penetration": 65,
+            "accuracy": 0.98,
+            "range_effective": 800,
+            "weight": 4.0
+        },
+        "awm": {
+            "name": "AWM",
+            "caliber": ".300 Win Mag",
+            "damage": 105,
+            "fire_rate": 22,
+            "magazine_size": 5,
+            "reload_time": 4.5,
+            "muzzle_velocity": 850.0,
+            "recoil_vertical": 50.0,
+            "recoil_horizontal": 8.0,
+            "penetration": 85,
+            "accuracy": 0.99,
+            "range_effective": 1000,
+            "weight": 6.9
+        },
+        "mp5": {
+            "name": "MP5",
+            "caliber": "9x19mm",
+            "damage": 26,
+            "fire_rate": 800,
+            "magazine_size": 30,
+            "reload_time": 2.0,
+            "muzzle_velocity": 400.0,
+            "recoil_vertical": 5.0,
+            "recoil_horizontal": 1.5,
+            "penetration": 12,
+            "accuracy": 0.88,
+            "range_effective": 100,
+            "weight": 2.54
+        },
+        "shotgun_s12k": {
+            "name": "S12K",
+            "caliber": "12 Gauge",
+            "damage": 22,
+            "fire_rate": 200,
+            "magazine_size": 5,
+            "reload_time": 3.0,
+            "muzzle_velocity": 350.0,
+            "recoil_vertical": 20.0,
+            "recoil_horizontal": 10.0,
+            "penetration": 8,
+            "accuracy": 0.6,
+            "range_effective": 50,
+            "weight": 4.0,
+            "pellet_count": 9
+        },
+        "pistol_p92": {
+            "name": "P92",
+            "caliber": "9x19mm",
+            "damage": 23,
+            "fire_rate": 350,
+            "magazine_size": 15,
+            "reload_time": 1.8,
+            "muzzle_velocity": 380.0,
+            "recoil_vertical": 8.0,
+            "recoil_horizontal": 2.0,
+            "penetration": 10,
+            "accuracy": 0.82,
+            "range_effective": 50,
+            "weight": 0.9
+        }
+    },
+    "attachments": {
+        "suppressor_ar": {
+            "name": "AR消音器",
+            "type": "muzzle",
+            "noise_reduction": 0.7,
+            "velocity_modifier": 0.95,
+            "weight": 0.3
+        },
+        "flash_hider": {
+            "name": "消焰器",
+            "type": "muzzle",
+            "flash_reduction": 0.9,
+            "recoil_reduction": 0.05,
+            "weight": 0.1
+        },
+        "compensator": {
+            "name": "补偿器",
+            "type": "muzzle",
+            "recoil_horizontal_reduction": 0.2,
+            "recoil_vertical_reduction": 0.1,
+            "weight": 0.15
+        },
+        "red_dot_sight": {
+            "name": "红点瞄准镜",
+            "type": "sight",
+            "magnification": 1.0,
+            "ads_speed_modifier": 1.1,
+            "weight": 0.1
+        },
+        "scope_2x": {
+            "name": "2倍镜",
+            "type": "sight",
+            "magnification": 2.0,
+            "ads_speed_modifier": 0.95,
+            "weight": 0.15
+        },
+        "scope_4x": {
+            "name": "4倍镜",
+            "type": "sight",
+            "magnification": 4.0,
+            "ads_speed_modifier": 0.85,
+            "weight": 0.25
+        },
+        "scope_8x": {
+            "name": "8倍镜",
+            "type": "sight",
+            "magnification": 8.0,
+            "ads_speed_modifier": 0.7,
+            "weight": 0.35
+        },
+        "vertical_grip": {
+            "name": "垂直握把",
+            "type": "grip",
+            "recoil_vertical_reduction": 0.15,
+            "weight": 0.1
+        },
+        "angled_grip": {
+            "name": "三角握把",
+            "type": "grip",
+            "ads_speed_modifier": 1.1,
+            "recoil_horizontal_reduction": 0.1,
+            "weight": 0.08
+        },
+        "extended_mag_ar": {
+            "name": "AR扩容弹匣",
+            "type": "magazine",
+            "capacity_bonus": 10,
+            "reload_speed_modifier": 0.95,
+            "weight": 0.1
+        },
+        "quickdraw_mag_ar": {
+            "name": "AR快速弹匣",
+            "type": "magazine",
+            "reload_speed_modifier": 1.3,
+            "weight": 0.08
+        }
+    },
+    "ammo_types": {
+        "7.62x39mm": { "weight": 0.016, "base_damage": 47, "penetration": 35 },
+        "5.56x45mm": { "weight": 0.012, "base_damage": 41, "penetration": 28 },
+        "7.92x57mm": { "weight": 0.027, "base_damage": 75, "penetration": 65 },
+        ".300 Win Mag": { "weight": 0.026, "base_damage": 105, "penetration": 85 },
+        "9x19mm": { "weight": 0.008, "base_damage": 26, "penetration": 12 },
+        "12 Gauge": { "weight": 0.042, "base_damage": 22, "penetration": 8 }
+    }
+}

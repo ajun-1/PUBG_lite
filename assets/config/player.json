@@ -1,0 +1,68 @@
+{
+    "player_settings": {
+        "movement": {
+            "walk_speed": 3.5,
+            "run_speed": 5.5,
+            "sprint_speed": 7.0,
+            "crouch_speed": 2.0,
+            "prone_speed": 0.8,
+            "jump_force": 5.0,
+            "lean_angle": 15.0,
+            "lean_speed": 8.0,
+            "stamina_max": 100.0,
+            "stamina_regen_rate": 15.0,
+            "stamina_sprint_drain": 20.0,
+            "stamina_jump_cost": 15.0
+        },
+        "camera": {
+            "fov_default": 75.0,
+            "fov_sprint": 85.0,
+            "fov_ads_modifier": 0.7,
+            "mouse_sensitivity": 0.3,
+            "ads_sensitivity_modifier": 0.5,
+            "camera_height_stand": 1.7,
+            "camera_height_crouch": 1.0,
+            "camera_height_prone": 0.3,
+            "headbob_intensity": 0.02,
+            "headbob_speed": 8.0
+        },
+        "interaction": {
+            "pickup_range": 3.0,
+            "door_interact_range": 2.0,
+            "loot_time_base": 0.5
+        }
+    },
+    "health_settings": {
+        "max_health": 100.0,
+        "body_part_multipliers": {
+            "head": 4.0,
+            "chest": 1.0,
+            "abdomen": 0.9,
+            "left_arm": 0.6,
+            "right_arm": 0.6,
+            "left_leg": 0.5,
+            "right_leg": 0.5
+        },
+        "bleeding_damage_per_second": 2.0,
+        "broken_bone_speed_penalty": 0.4,
+        "painkiller_duration": 120.0,
+        "bandage_heal_amount": 30.0,
+        "medkit_heal_amount": 100.0,
+        "medkit_use_time": 8.0
+    },
+    "inventory_settings": {
+        "grid_width": 10,
+        "grid_height": 28,
+        "backpack_slots": {
+            "level_0": 0,
+            "level_1": 20,
+            "level_2": 50,
+            "level_3": 70
+        },
+        "pocket_slots": 16,
+        "secure_container_slots": 4,
+        "max_weight_kg": 70.0,
+        "overweight_threshold_kg": 50.0,
+        "overweight_speed_penalty": 0.3
+    }
+}

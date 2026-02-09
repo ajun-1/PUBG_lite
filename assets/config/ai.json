@@ -1,0 +1,61 @@
+{
+    "ai_settings": {
+        "perception": {
+            "visual_range": 150.0,
+            "visual_fov": 120.0,
+            "hearing_range": 80.0,
+            "detection_time_base": 0.5,
+            "detection_time_moving": 0.3,
+            "memory_duration": 30.0
+        },
+        "behavior": {
+            "patrol_speed": 2.0,
+            "combat_speed": 4.0,
+            "sprint_speed": 6.0,
+            "cover_search_radius": 25.0,
+            "flank_angle_min": 45.0,
+            "flank_angle_max": 135.0,
+            "retreat_health_threshold": 0.3,
+            "aggression_base": 0.5
+        },
+        "accuracy": {
+            "easy": {
+                "base_accuracy": 0.3,
+                "aim_time": 1.5,
+                "reaction_time": 1.0,
+                "burst_control": 0.4
+            },
+            "normal": {
+                "base_accuracy": 0.5,
+                "aim_time": 0.8,
+                "reaction_time": 0.5,
+                "burst_control": 0.6
+            },
+            "hard": {
+                "base_accuracy": 0.75,
+                "aim_time": 0.4,
+                "reaction_time": 0.25,
+                "burst_control": 0.85
+            },
+            "veteran": {
+                "base_accuracy": 0.9,
+                "aim_time": 0.2,
+                "reaction_time": 0.1,
+                "burst_control": 0.95
+            }
+        },
+        "squad": {
+            "max_squad_size": 4,
+            "communication_delay": 0.5,
+            "cover_spread_distance": 5.0,
+            "support_range": 30.0
+        }
+    },
+    "spawn_settings": {
+        "enemy_density_per_km2": 15,
+        "patrol_group_size_min": 2,
+        "patrol_group_size_max": 4,
+        "respawn_time": 300.0,
+        "safe_zone_radius": 100.0
+    }
+}
